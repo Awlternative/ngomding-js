@@ -1,0 +1,120 @@
+const dataProjects = [
+
+    {
+        channelName: "GreatStack",
+        youtubeSrc: "https://www.youtube.com/@GreatStackDev",
+        path: "Codes/great-stack/",
+        projects: {
+            js_30_day: [
+                {
+                    day: 1,
+                    title: "Weather App #1",
+                    link: "day-1-weather-app/index.html",
+                },
+                {
+                    day: 2,
+                    title: "To-Do List App #2",
+                    link: "day-2-todo-list-app/index.html",
+                },
+                {
+                    day: 4,
+                    title: "Random Password Generator App #4",
+                    link: "day-4-random-password-generator/index.html",
+                },
+                {
+                    day: 5,
+                    title: "Notes App #5",
+                    link: "day-5-notes-app/index.html",
+                },
+                {
+                    day: 6,
+                    title: "Age Calculator App #6",
+                    link: "day-6-age-calculator/index.html",
+                },
+                {
+                    day: 7,
+                    title: "Daily Quote App #7",
+                    link: "day-7-daily-quote/index.html",
+                },
+                {
+                    day: 8,
+                    title: "QR Code App #8",
+                    link: "day-8-qr-code/index.html",
+                },
+                {
+                    day: 9,
+                    title: "Toast Notification #9",
+                    link: "day-9-toast-notification/index.html",
+                },
+                {
+                    day: 10,
+                    title: "Music Player #10",
+                    link: "day-10-music-player/index.html",
+                },
+                {
+                    day: 11,
+                    title: "Stopwatch #11",
+                    link: "day-11-stopwatch/index.html",
+                },
+                {
+                    day: 12,
+                    title: "Calculator #12",
+                    link: "day-12-calculator/index.html",
+                },
+                {
+                    day: 13,
+                    title: "- #13",
+                    link: "day-13-(-)/index.html",
+                },
+            ]
+        }
+    },
+]
+
+const projectList = document.getElementById("project-list");
+
+dataProjects.forEach((channel)=> {
+    const path = channel.path;
+
+    const channelSection = document.createElement("section");
+    channelSection.id = channel.youtubeSrc;
+    channelSection.className = "flex flex-row gap-12 pl-12 justify-start items-baseline";
+
+    const projects = channel.projects;
+    const projectSection = document.createElement("div");
+    projectSection.className = "bg-gray-50 min-w-[1000px] hover:shadow-green-400 transition-all duration-300 h-full max-w-[900px] overflow-hidden max-h-[80vh] p-6 pf rounded-2xl shadow-lg pl-8";
+    channelSection.appendChild(projectSection);
+
+    const wrap = document.createElement("div");
+    wrap.className = "flex w-full flex-wrap gap-6 text-2xl";
+    projectSection.appendChild(wrap);
+
+
+    for (const projectType in projects) {
+        if (Array.isArray(projects[projectType])) {
+            projects[projectType].forEach((project) => {
+
+                const projectLink = document.createElement("a");
+                const tailwindColor = "bg-green-700";
+                projectLink.className = `flex w-auto text-center px-6 py-2 ${tailwindColor} text-white rounded-md hover:bg-green-600`
+                projectLink.href = `${path}${project.link}`;
+                projectLink.textContent = `${project.title}`;
+
+                wrap.appendChild(projectLink);
+            });
+        } else {
+            const project = projects[projectType];
+            const projectSection = document.createElement("div");
+            projectSection.className = "bg-gray-50 min-w-[500px] hover:shadow-green-400 transition-all duration-300 h-full max-w-[900px] overflow-hidden max-h-[80vh] p-6 pf rounded-2xl shadow-lg pl-8";
+
+            const projectLink = document.createElement("a");
+            projectLink.href = `${path}${project.link}`;
+            projectLink.textContent = `${project.title}`;
+
+            projectSection.appendChild(projectLink);
+            channelSection.appendChild(projectSection);
+        }
+    }
+
+    projectList.appendChild(channelSection);
+});
