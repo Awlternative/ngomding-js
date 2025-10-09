@@ -81,6 +81,11 @@ const dataProjects = [
                     title: "Form Validation #16",
                     link: "day-16-form-validation/index.html",
                 },
+                {
+                    day: 17,
+                    title: "Horizontal Scrolling #17",
+                    link: "day-17-horizontal-scrolling/index.html",
+                },
             ]
         }
     },
