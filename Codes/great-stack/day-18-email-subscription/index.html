@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Email Subscription - Day 18</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="hero">
+        <h3>Segera Hadir!</h3>
+        <h1>Produk Unggulan Kami <br> Sebuah Website Ringan dan Dinamis</h1>
+        <p>Berlangganan untuk detail lebih lanjut</p>
+        <form name="submit-to-google-sheet">
+            <input type="email" name="Email" placeholder="Masukkan Email Anda" required>
+            <button type="submit"> <img src="send-icon.png" width="30px"></button>
+        </form>
+        <span id="msg">
+            
+        </span>
+    </div>
+
+    <script>
+        const scriptURL = 'https://script.google.com/macros/s/AKfycbyfv45ulomvpgIlkbTKaIWjSNrm_J-9SrsSQsim8nqGWPg9BO6RkyGhuw7WcyLK-aC3/exec'
+        const form = document.forms['submit-to-google-sheet']
+        const msg = document.getElementById("msg");
+
+        form.addEventListener('submit', e => {
+            e.preventDefault()
+            fetch(scriptURL, { method: 'POST', body: new FormData(form) })
+                .then(response => {
+                    msg.innerHTML = "Terima Kasih Telah Berlangganan!";
+                    setTimeout(function (){
+                        msg.innerHTML = "";
+                    }, 5000)
+                    form.reset()
+                })
+                .catch(error => console.error('Error!', error.message))
+        })
+    </script>
+</body>
+
+</html>

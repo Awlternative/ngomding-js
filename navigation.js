@@ -101,8 +101,14 @@ dataProjects.forEach((channel)=> {
     channelSection.className = "flex flex-row gap-12 pl-12 justify-start items-baseline";
 
     const projects = channel.projects;
+
+    const channelName = document.createElement("h2");
+    channelName.textContent = channel.channelName;
+    channelName.className = "text-4xl font-bold text-gray-200 ";
+    projectList.appendChild(channelName);
+
     const projectSection = document.createElement("div");
-    projectSection.className = "bg-gray-50 min-w-[1000px] hover:shadow-green-400 transition-all duration-300 h-full max-w-[900px] overflow-hidden max-h-[80vh] p-6 pf rounded-2xl shadow-lg pl-8";
+    projectSection.className = "bg-gray-50 min-w-[1000px] hover:shadow-green-400 transition-all duration-300 h-full overflow-hidden max-h-[80vh] p-6 pf rounded-2xl shadow-lg pl-8";
     channelSection.appendChild(projectSection);
 
     const wrap = document.createElement("div");
