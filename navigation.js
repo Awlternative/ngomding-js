@@ -63,8 +63,23 @@ const dataProjects = [
                 },
                 {
                     day: 13,
-                    title: "- #13",
-                    link: "day-13-(-)/index.html",
+                    title: "Popup #13",
+                    link: "day-13-popup/index.html",
+                },
+                {
+                    day: 14,
+                    title: "Show/Hide Password #14",
+                    link: "day-14-show-hide-password/index.html",
+                },
+                {
+                    day: 15,
+                    title: "Dark Theme #15",
+                    link: "day-15-dark-theme/index.html",
+                },
+                {
+                    day: 16,
+                    title: "Form Validation #16",
+                    link: "day-16-form-validation/index.html",
                 },
             ]
         }
@@ -96,7 +111,7 @@ dataProjects.forEach((channel)=> {
 
                 const projectLink = document.createElement("a");
                 const tailwindColor = "bg-green-700";
-                projectLink.className = `flex w-auto text-center px-6 py-2 ${tailwindColor} text-white rounded-md hover:bg-green-600`
+                projectLink.className = `flex w-auto  text-center px-6 py-2 ${tailwindColor} text-white rounded-md hover:bg-green-600`
                 projectLink.href = `${path}${project.link}`;
                 projectLink.textContent = `${project.title}`;
 

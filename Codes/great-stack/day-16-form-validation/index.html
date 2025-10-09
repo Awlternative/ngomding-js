@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Validation - Day 16</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/012735e05b.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="container">
+        <form action="">
+            <i class="fas fa-paper-plane"></i>
+
+            <div class="input-group">
+                <label for="fullname">Full Name</label>
+                <input type="text" id="fullname" placeholder="Enter your full name" onkeyup="validateName()">
+                <span id="fullname-error"></span>
+            </div>
+
+            <div class="input-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="Enter your phone number" onkeyup="validatePhone()">
+                <span id="phone-error"></span>
+            </div>
+            
+            <div class="input-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Enter your email" onkeyup="validateEmail()">
+                <span id="email-error"></span>
+            </div>
+
+            <div class="input-group">
+                <label for="message">Message</label>
+                <textarea rows="5" id="message" placeholder="Enter your message" onkeyup="validateMessage()"></textarea>
+                <span id="message-error"></span>
+            </div>
+
+            <button onclick="return validateForm()">Submit</button>
+            <span id="submit-error"></span>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
