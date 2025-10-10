@@ -86,6 +86,16 @@ const dataProjects = [
                     title: "Horizontal Scrolling #17",
                     link: "day-17-horizontal-scrolling/index.html",
                 },
+                {
+                    day: 18,
+                    title: "Email Subscription #18",
+                    link: "day-18-email-subscription/index.html",
+                },
+                {
+                    day: 19,
+                    title: "Password Strength Checker #19",
+                    link: "day-19-password-strength/index.html",
+                },
             ]
         }
     },
