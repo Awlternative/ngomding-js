@@ -96,6 +96,16 @@ const dataProjects = [
                     title: "Password Strength Checker #19",
                     link: "day-19-password-strength/index.html",
                 },
+                {
+                    day: 20,
+                    title: "Text to Speech #20",
+                    link: "day-20-text-to-speech/index.html",
+                },
+                {
+                    day: 21,
+                    title: "Launching Countdown #21",
+                    link: "day-21-launching-countdown/index.html",
+                },
             ]
         }
     },
@@ -132,7 +142,8 @@ dataProjects.forEach((channel)=> {
 
                 const projectLink = document.createElement("a");
                 const tailwindColor = "bg-green-700";
-                projectLink.className = `flex w-auto  text-center px-6 py-2 ${tailwindColor} text-white rounded-md hover:bg-green-600`
+                projectLink.className = `flex w-auto  text-center px-12 py-2 ${tailwindColor} text-white rounded-md`;
+                projectLink.style = "flex-grow: 1; box-sizing: border-box; text-decoration: none; align-items: center; justify-content: center; display: flex; height: 60px;";
                 projectLink.href = `${path}${project.link}`;
                 projectLink.textContent = `${project.title}`;
 
