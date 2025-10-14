@@ -106,6 +106,11 @@ const dataProjects = [
                     title: "Launching Countdown #21",
                     link: "day-21-launching-countdown/index.html",
                 },
+                {
+                    day: 22,
+                    title: "Image Transition #22",
+                    link: "day-22-image-transition/index.html",
+                },
             ]
         }
     },
