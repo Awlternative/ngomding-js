@@ -111,6 +111,16 @@ const dataProjects = [
                     title: "Image Transition #22",
                     link: "day-22-image-transition/index.html",
                 },
+                {
+                    day: 23,
+                    title: "Mini Calendar #22",
+                    link: "day-23-mini-calendar/index.html",
+                },
+                {
+                    day: 24,
+                    title: "Select Menu Design #24",
+                    link: "day-24-select-menu/index.html",
+                },
             ]
         }
     },
