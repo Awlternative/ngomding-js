@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Circular Progress Bar - Day 25</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+</body>
+
+<div class="container">
+    <div class="skill">
+        <div class="outer">
+            <div class="inner">
+                <div id="number">
+
+                </div>
+            </div>
+        </div>
+
+        <svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="160px" height="160px">
+            <defs>
+                <linearGradient id="GradientColor">
+                    <stop offset="0%" stop-color="#e91e63" />
+                    <stop offset="100%" stop-color="#673ab7" />
+                </linearGradient>
+            </defs>
+            <circle id="circular-progress" cx="80" cy="80" r="70" stroke-linecap="round" />
+        </svg>
+    </div>
+    <div class="control">
+        <button id="minus">-</button>
+        <button id="reset">reset</button>
+        <button id="full">full</button>
+        <button id="plus">+</button>
+    </div>
+</div>
+
+<script>
+    const reset = document.getElementById("reset");
+    const full = document.getElementById("full");
+    const plus = document.getElementById("plus");
+    const minus = document.getElementById("minus");
+    const circularProgress = document.getElementById("circular-progress");
+    const number = document.getElementById("number");
+
+
+    let counter = 0;
+    const max = 100;
+    const radius = 70;
+    const init = 23;
+    const circumference = 2 * Math.PI * radius;
+
+    circularProgress.style.strokeDasharray = circumference;
+
+    function updateProgress(value) {
+        const offset = circumference - (value / 100) * circumference;
+        circularProgress.style.strokeDashoffset = offset;
+        number.textContent = value + "%";
+    }
+
+    function initProgress() {
+        counter = init;
+        updateProgress(counter);
+    }
+
+    reset.onclick = function () {
+        counter = 0;
+        updateProgress(counter);
+    }
+
+    full.onclick = function () {
+        counter = max;
+        updateProgress(counter);
+    }
+    plus.onclick = () => {
+        if (counter < max) {
+            counter += 5;
+            updateProgress(counter);
+        }
+    }
+
+    minus.onclick = () => {
+        if (counter > 0) {
+            counter -= 5;
+            updateProgress(counter);
+        }
+    }
+
+    initProgress();
+
+
+</script>
+
+</html>

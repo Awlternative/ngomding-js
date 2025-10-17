@@ -121,6 +121,11 @@ const dataProjects = [
                     title: "Select Menu Design #24",
                     link: "day-24-select-menu/index.html",
                 },
+                {
+                    day: 25,
+                    title: "Circular Progress Bar #25",
+                    link: "day-25-circular-progress-bar/index.html",
+                },
             ]
         }
     },
