@@ -9,18 +9,17 @@
 </head>
 
 <body>
-</body>
-
-<div class="container">
-    <div class="skill">
-        <div class="outer">
+    
+    <div class="container">
+        <div class="skill">
+            <div class="outer">
             <div class="inner">
                 <div id="number">
 
                 </div>
             </div>
         </div>
-
+        
         <svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="160px" height="160px">
             <defs>
                 <linearGradient id="GradientColor">
@@ -53,9 +52,9 @@
     const radius = 70;
     const init = 23;
     const circumference = 2 * Math.PI * radius;
-
+    
     circularProgress.style.strokeDasharray = circumference;
-
+    
     function updateProgress(value) {
         const offset = circumference - (value / 100) * circumference;
         circularProgress.style.strokeDashoffset = offset;
@@ -71,7 +70,7 @@
         counter = 0;
         updateProgress(counter);
     }
-
+    
     full.onclick = function () {
         counter = max;
         updateProgress(counter);
@@ -91,8 +90,9 @@
     }
 
     initProgress();
-
-
+    
+    
 </script>
 
+</body>
 </html>

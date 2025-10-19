@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,21 +10,25 @@
         .scrollbar-hidden::-webkit-scrollbar {
             display: none;
         }
-    </style>    
+    </style>
 </head>
-<body class="bg-[#222]">
-    <main class="flex flex-col justify-start items-start h-screen max-h-screen w-auto min-w-screen py-12 gap-12">
-        <header class="flex px-12">
-            <h1 class="text-5xl font-bold text-yellow-600">
+
+<body class="relative min-h-screen overflow-auto text-white">
+    <div class="fixed inset-0 bg-gradient-to-b from-[#1a1b2e] to-[#2a1f4d]"></div>
+      <main class="relative z-10 min-h-screen flex flex-col items-center justify-start p-12">
+        <header class="flex px-12 mb-12">
+            <h1
+                class="text-5xl font-bold bg-gradient-to-r from-white via-[#d9d9d9] to-white bg-clip-text text-transparent">
                 JavaScript Mini Projects
             </h1>
         </header>
 
-        <div id="project-list" class="w-full px-6">
+        <div id="project-list" class="w-full px-6 bg-red">
             <!-- <section class="flex flex-row gap-12 pl-12 justify-start items-baseline">
             </section> -->
         </div>
     </main>
     <script src="navigation.js"></script>
 </body>
+
 </html>

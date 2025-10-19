@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Page - Day 26</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="product">
+            <div class="gallery">
+                <img src="images/dst-152b.jpg" id="productImg">
+            </div>
+            <div class="details">
+                <h1>Donner DST-152B</h1>
+                <h2>$199.00</h2>
+                <h3>%5 OFF</h3>
+                <p>Sebuah Gitar Stratocaster Elektrik Hitam dari Donner dengan konfigurasi pickup HSS yang menawarkan fleksibelitas suara.</p>
+                <form>
+                    <div class="color-select">
+                        <p>Color:</p>
+                        <label for="black">
+                            <input type="radio" name="color" id="black">
+                            <span>Black</span>
+                        </label>
+                        <label for="white">
+                            <input type="radio" name="color" id="white">
+                            <span>White</span>
+                        </label>
+                        <label for="blue">
+                            <input type="radio" name="color" id="blue">
+                            <span>Blue</span>
+                        </label>
+                    </div>
+
+                    <div class="quantity-select">
+                        <p>Jumlah Barang</p>
+                        <input type="number" value="1">
+                    </div>
+                    <button>
+                        Beli Sekarang
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+
+<script>
+    let productImg = document.getElementById("productImg");
+    let btn = document.getElementsByClassName("btn");
+    let black = document.getElementById("black");
+    let white = document.getElementById("white");
+    let blue = document.getElementById("blue");
+
+    function activer(id) {
+        for(bt of btn){
+            bt.classList.remove("active");
+        }
+        id.classList.add("active");
+    }
+
+    black.onclick = function(){
+        productImg.src = "images/dst-152b.jpg";
+        aciver(black);
+    }
+    white.onclick = function(){
+        productImg.src = "images/dst-152w.jpg";
+        aciver(black);
+    }
+    blue.onclick = function(){
+        productImg.src = "images/dst-152r.jpg";
+        aciver(black);
+    }
+</script>
+</html>
