@@ -131,6 +131,11 @@ const dataProjects = [
                     title: "Pruduct Page #26",
                     link: "day-26-product-page/index.html",
                 },
+                {
+                    day: 27,
+                    title: "Crypto Currency #27",
+                    link: "day-27-crypto-currency/index.html",
+                },
             ]
         }
     },
