@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Crypto Currency - Day 27</title>
     <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
 </head>
 
 <body>
@@ -31,21 +32,21 @@
             <div class="coin">
                 <img src="images/bitcoin.png">
                 <div>
-                    <h3>$00</h3>
+                    <h3>$<span id="bitcoin-price"></span></h3>
                     <p>Bitcoin</p>
                 </div>
             </div>
             <div class="coin">
                 <img src="images/dogecoin.png">
                 <div>
-                    <h3>$00</h3>
+                    <h3>$<span id="dogecoin-price"></span></h3>
                     <p>Dogecoin</p>
                 </div>
             </div>
             <div class="coin">
                 <img src="images/ethereum.png">
                 <div>
-                    <h3>$00</h3>
+                    <h3>$<span id="ethereum-price"></span></h3>
                     <p>Ethereum</p>
                 </div>
             </div>
@@ -53,5 +54,6 @@
 
     </div>
 </body>
+<script src="script.js"></script>
 
 </html>
