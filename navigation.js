@@ -136,6 +136,21 @@ const dataProjects = [
                     title: "Crypto Currency #27",
                     link: "day-27-crypto-currency/index.html",
                 },
+                {
+                    day: 28,
+                    title: "Digital Clock #28",
+                    link: "day-28-digital-clock/index.html",
+                },
+                {
+                    day: 29,
+                    title: "Drag and Drop #29",
+                    link: "day-29-drag-and-drop/index.html",
+                },
+                {
+                    day: 30,
+                    title: "Image Share #30",
+                    link: "day-30-image-search/index.html",
+                },
             ]
         }
     },
