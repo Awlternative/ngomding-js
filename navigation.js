@@ -148,8 +148,8 @@ const dataProjects = [
                 },
                 {
                     day: 30,
-                    title: "Image Share #30",
-                    link: "day-30-image-search/index.html",
+                    title: "Image Search Engine #30",
+                    link: "day-30-image-search-engine/index.html",
                 },
             ]
         }

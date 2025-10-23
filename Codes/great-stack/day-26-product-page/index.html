@@ -15,10 +15,10 @@
                 <img src="images/dst-152b.jpg" id="productImg">
             </div>
             <div class="details">
-                <h1>Donner DST-152B</h1>
+                <h1 id="item-name">Donner DST-152B</h1>
                 <h2>$199.00</h2>
                 <h3>%5 OFF</h3>
-                <p>Sebuah Gitar Stratocaster Elektrik Hitam dari Donner dengan konfigurasi pickup HSS yang menawarkan fleksibelitas suara.</p>
+                <p>Sebuah Gitar Stratocaster Elektrik dari Donner dengan konfigurasi pickup HSS yang menawarkan fleksibelitas suara.</p>
                 <form>
                     <div class="color-select">
                         <p>Color:</p>
@@ -55,6 +55,7 @@
     let black = document.getElementById("black");
     let white = document.getElementById("white");
     let blue = document.getElementById("blue");
+    let item = document.getElementById("item-name");
 
     function activer(id) {
         for(bt of btn){
@@ -65,14 +66,17 @@
 
     black.onclick = function(){
         productImg.src = "images/dst-152b.jpg";
+        item.innerText = ("Donner DST-152B");
         aciver(black);
     }
     white.onclick = function(){
         productImg.src = "images/dst-152w.jpg";
+        item.innerText = ("Donner DST-152W");
         aciver(black);
     }
     blue.onclick = function(){
         productImg.src = "images/dst-152r.jpg";
+        item.innerText = ("Donner DST-152R");
         aciver(black);
     }
 </script>
