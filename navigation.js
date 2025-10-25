@@ -169,8 +169,8 @@ const dataProjects = [
                 link: "button-ripple-effect/index.html",
             },
             {
-                title: "Video Trailer Popup",
-                link: "-/index.html",
+                title: "Video Popup",
+                link: "video-popup/index.html",
             },
             {
                 title: "Background Image Scroll Effect",
