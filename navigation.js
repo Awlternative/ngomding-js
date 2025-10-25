@@ -162,7 +162,7 @@ const dataProjects = [
     {
         channelName: "JavaScript King",
         youtubeSrc: "https://www.youtube.com/@JavaScriptKing",
-        path: "Codes/javascript-king/",
+        path: "src/javascript-king/",
         projects: [
             {
                 title: "Button Ripple Effect",
@@ -229,7 +229,7 @@ const dataProjects = [
     {
         channelName: "Coding Nepal",
         youtubeSrc: "https://www.youtube.com/@CodingNepal",
-        path: "Codes/coding-nepal/",
+        path: "src/coding-nepal/",
         projects: [
             {
                 title: "-",
