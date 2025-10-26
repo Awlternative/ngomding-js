@@ -8,7 +8,6 @@ const bottomSection = document.querySelector(".bottom");
 
 const keyMap = {
   s: "ride",
-  x: "ride",
   z: "ride",
   f: "crash1",
   d: "crash1",
@@ -21,9 +20,9 @@ const keyMap = {
   ",": "closedHH",
   b: "snare",
   n: "snare",
+  x: "tom",
   c: "tom",
-  v: "tom",
-  " ": "kick",
+  v: "kick",
   " ": "kick",
 };
 
