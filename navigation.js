@@ -174,7 +174,7 @@ const dataProjects = [
             },
             {
                 title: "Background Image Scroll Effect",
-                link: "-/index.html",
+                link: "background-scroll-effect/index.html",
             },
             {
                 title: "Drum Kits",
