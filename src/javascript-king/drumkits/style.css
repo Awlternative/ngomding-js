@@ -1,0 +1,122 @@
+body{
+    margin: 0;
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+    justify-content: center;
+    background-color: skyblue;
+}
+
+h1{
+    font-size: 50px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    letter-spacing: 4px;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    white-space: nowrap;
+}
+
+.container{
+    text-align: center;
+}
+
+.btn{
+    padding: 10px 50px;
+    padding-bottom: 80px;
+    border: 0;
+    background-color: white;
+    margin: 10px;
+    font-size:30px;
+    min-width: 200px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3);
+    background-image: url("images/kick.png");
+    background-size: contain;
+    background-position: center 38px;
+    background-repeat: no-repeat;
+    font-family: sans-serif;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, .3);
+    color: black;
+    cursor: pointer;
+    text-transform: capitalize;
+}
+
+.btn:hover{
+    color: skyblue;
+}
+
+.btn:active{
+    background-size: 100%;
+}
+
+/* === tambahan keyboard manual === */
+
+.toggle-btn {
+  margin-top: 20px;
+  background-color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.toggle-btn:hover {
+  background-color: #f0f8ff;
+  color: #0077b6;
+}
+
+.toggle-btn.active {
+  background-color: #0077b6;
+  color: white;
+}
+
+.keyboard-guide {
+  margin-top: 15px;
+  background: rgba(255,255,255,0.8);
+  border-radius: 10px;
+  padding: 15px 25px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  max-width: 600px;
+  text-align: left;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.keyboard-guide h3 {
+  margin-top: 0;
+  color: #333;
+  font-family: 'Arial Black', sans-serif;
+  font-size: 20px;
+}
+
+.keyboard-guide .keys {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px 20px;
+}
+
+.keyboard-guide code {
+  background-color: #333;
+  color: white;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.keyboard-guide.hidden {
+  opacity: 0;
+  transform: scale(0.95);
+  pointer-events: none;
+}
+
+.keyboard-guide.visible {
+  opacity: 1;
+  transform: scale(1);
+}

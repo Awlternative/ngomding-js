@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Drum Kits</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+  <h1>Drum Kits <i class="fa-solid fa-drum"></i></h1>
+  <div class="container">
+    <div class="top"></div>
+    <div class="mid"></div>
+    <div class="bottom"></div>
+  </div>
+
+  <button id="toggleKeyboard" class="toggle-btn"><i class="fa-solid fa-keyboard"></i> Keyboard Guide</button>
+
+  <div class="keyboard-guide hidden">
+    <h3>Keyboard Controls</h3>
+    <div class="keys">
+      <div><strong>Kick</strong>: <code>Space, Left Alt</code></div>
+      <div><strong>Snare</strong>: <code>B, N / Left Mouse</code></div>
+      <div><strong>Tom</strong>: <code>C, V</code></div>
+      <div><strong>Open Hi-Hat</strong>: <code>J, K, L</code></div>
+      <div><strong>Closed Hi-Hat</strong>: <code>M, ',' / Right Mouse</code></div>
+      <div><strong>Crash 1</strong>: <code>F, D</code></div>
+      <div><strong>Crash 2</strong>: <code>H, G</code></div>
+      <div><strong>Ride</strong>: <code>S, X, Z</code></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    const toggleBtn = document.getElementById("toggleKeyboard");
+    const guide = document.querySelector(".keyboard-guide");
+
+    toggleBtn.addEventListener("click", () => {
+      guide.classList.toggle("hidden");
+      guide.classList.toggle("visible");
+      toggleBtn.classList.toggle("active");
+    });
+  </script>
+</body>
+
+</html>
