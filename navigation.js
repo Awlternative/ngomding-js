@@ -178,51 +178,51 @@ const dataProjects = [
             },
             {
                 title: "Drum Kits",
-                link: "-/index.html",
+                link: "drumkits/index.html",
             },
             {
                 title: "Auto Text Effect",
-                link: "-/index.html",
+                link: "auto-text-effect/index.html",
             },
             {
                 title: "Tab Section",
-                link: "-/index.html",
+                link: "tab-section/index.html",
             },
             {
                 title: "Anime Pics Generator",
-                link: "-/index.html",
+                link: "anime-pics-generator/index.html",
             },
             {
                 title: "Temp Converter",
-                link: "-/index.html",
+                link: "temp-converter/index.html",
             },
             {
                 title: "BMI Calculator",
-                link: "-/index.html",
+                link: "bmi-calculator/index.html",
             },
             {
                 title: "Currency Converter",
-                link: "-/index.html",
+                link: "currency-converter/index.html",
             },
             {
                 title: "Weight Converter",
-                link: "-/index.html",
+                link: "weight-converter/index.html",
             },
             {
                 title: "New Year Countdown",
-                link: "-/index.html",
+                link: "new-year-countdown/index.html",
             },
             {
                 title: "Animated Search Bar",
-                link: "-/index.html",
+                link: "animated-search-bar/index.html",
             },
             {
                 title: "Rotating Image Gallery",
-                link: "-/index.html",
+                link: "rotating-image-gallery/index.html",
             },
             {
                 title: "Step Progress Bar",
-                link: "-/index.html",
+                link: "step-progress-bar/index.html",
             },
         ]
     },
