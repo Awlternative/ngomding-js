@@ -133,8 +133,8 @@ const dataProjects = [
                 },
                 {
                     day: 26,
-                    title: "Pruduct Page ",
-                    src: "day-26-product-page/index.html",
+                    title: "Product Page ",
+                    link: "day-26-product-page/index.html",
                 },
                 {
                     day: 27,

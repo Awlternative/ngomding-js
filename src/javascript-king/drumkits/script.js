@@ -131,7 +131,7 @@ window.addEventListener("keydown", (e) => {
   if (e.code === "AltLeft") {
     e.preventDefault();
     e.stopPropagation();
-    const kit = "kick"; // misal lu mau jadikan Alt kiri = kick
+    const kit = "kick"; // Alt untuk kick
     const btn = [...document.querySelectorAll(".btn")].find(b => b.innerHTML === kit);
     if (btn) btn.click();
   }
