@@ -185,8 +185,8 @@ const dataProjects = [
                 link: "auto-text-effect/index.html",
             },
             {
-                title: "Tab Section",
-                link: "tab-section/index.html",
+                title: "Tabs Section",
+                link: "tabs-section/index.html",
             },
             {
                 title: "Anime Pics Generator",

@@ -1,0 +1,87 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    display: flex;
+    background: #abd0f5;
+    color: brown;
+}
+
+img{
+    display: block;
+    width: 100%;
+    border-radius: 0.5rem;
+    object-fit: cover;
+    height: 30rem;
+    margin-bottom: 2rem;
+}
+
+.section-center{
+    width: 90vw;
+    margin: 0 auto;
+    max-width: 1170px;
+    min-width: 340px;
+    padding: 5rem 0;
+}
+
+.tabs{
+background: #eaf5f9;
+border-radius: .5rem;
+grid-template-rows: auto 1fr;
+}
+
+.button{
+    padding: 1rem 0;
+    border: 0;
+    font-size: 1rem;
+    background: #94abdb;
+    cursor: pointer;
+    transition: all .3s ease-in-out;
+    letter-spacing: .25rem;
+}
+
+.btn-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.button:nth-child(1){
+    border-top-left-radius: 0.5rem;
+}
+
+.button:nth-child(3){
+    border-top-right-radius: 0.5rem;
+}
+
+.button:hover:not(.active){
+    background: #e93b81;
+    color: white;
+}
+
+.tabs-content{
+    padding: 2rem 1.5rem;
+}
+
+@media (min-width:992px) {
+    .image{
+        margin-bottom: 0;
+    }
+
+    .section-center{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+column-gap: 2rem;
+    }
+}
+
+.content{
+    display: none;
+}
+
+.content.active{
+    display: block;
+}
+
+.button.active{
+    background: #eaf5f9;
+}
