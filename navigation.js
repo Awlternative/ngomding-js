@@ -268,19 +268,19 @@ dataProjects.forEach((channel) => {
     const projects = channel.projects;
     const projectSection = document.createElement("div");
     projectSection.className =
-        "bg-transparent w-full border border-[#fbbf24]/50 rounded-2xl xl:min-w-[700px] transition-all duration-300 h-full overflow-hidden p-6 gap-6 flex flex-col gap-y- justify-start items-center shadow-[0_0_20px_rgba(251,191,36,0.15)]";
+        "bg-transparent w-full border border-[#fbbf24]/50 rounded-2xl xl:min-w-[700px] transition-all duration-300 h-full overflow-hidden p-6 gap-6 max-md:gap-2 flex flex-col justify-start items-center shadow-[0_0_20px_rgba(251,191,36,0.15)]";
 
     const channelName = document.createElement("a");
     channelName.textContent = channel.channelName;
     channelName.href = channel.youtubeSrc;
     channelName.className =
-        "text-4xl font-bold text-[#fbbf24] drop-shadow-[0_0_6px_rgba(251,191,36,0.3)]";
+        "text-4xl max-md:text-xl mb-6 font-bold text-[#fbbf24] drop-shadow-[0_0_6px_rgba(251,191,36,0.3)]";
     channelSection.appendChild(projectSection);
 
     projectSection.appendChild(channelName);
 
     const wrap = document.createElement("div");
-    wrap.className = "flex w-full flex-wrap gap-6 text-2xl";
+    wrap.className = "flex w-full flex-wrap gap-6 text-2xl max-md:text-sm max-md:gap-2 justify-center items-center";
     projectSection.appendChild(wrap);
 
     for (const projectType in projects) {
@@ -289,9 +289,9 @@ dataProjects.forEach((channel) => {
                 const projectLink = document.createElement("a");
                 const buttonColor =
                     "bg-[#2a1f4d]/30 hover:bg-[#2a1f4d]/60 hover:border-[#f59e0b]/70 hover:text-[#fbbf24] hover:shadow-[0_0_15px_rgba(251,191,36,0.25)] max-md:text-xs";
-                projectLink.className = `flex w-auto text-center px-12 max-md:px-4 py-2 max-md:py-1 border border-transparent text-white transition-all duration-300 rounded-xl ${buttonColor}`;
+                projectLink.className = `flex w-auto text-center px-8 max-md:px-2 py-2 max-md:py-1 border border-transparent text-white transition-all duration-300 rounded-xl ${buttonColor}`;
                 projectLink.style =
-                    "flex-grow: 1; box-sizing: border-box; text-decoration: none; align-items: center; justify-content: center; display: flex; height: 60px;";
+                    "flex-grow: 1; box-sizing: border-box; text-decoration: none; align-items: center; justify-content: center; display: flex; min-height: 50px;";
                 projectLink.href = `${path}${project.link}`;
                 projectLink.textContent = `${project.title}`;
 
@@ -308,7 +308,7 @@ dataProjects.forEach((channel) => {
                 "bg-[#2a1f4d]/30 hover:bg-[#2a1f4d]/60 hover:border-[#f59e0b]/70 hover:text-[#fbbf24] hover:shadow-[0_0_15px_rgba(251,191,36,0.25)] max-md:text-xs";
             projectLink.className = `flex w-auto text-center px-12 max-md:px-4 py-2 max-md:py-1 border border-transparent text-white transition-all duration-300 rounded-xl ${buttonColor}`;
             projectLink.style =
-                "flex-grow: 1; box-sizing: border-box; text-decoration: none; align-items: center; justify-content: center; display: flex; height: 60px;";
+                "flex-grow: 1; box-sizing: border-box; text-decoration: none; align-items: center; justify-content: center; display: flex; min-height: 50px;";
             projectLink.href = `${path}${project.link}`;
             projectLink.textContent = `${project.title}`;
 
