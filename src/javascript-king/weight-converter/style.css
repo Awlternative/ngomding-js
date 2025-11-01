@@ -4,40 +4,50 @@ body{
     justify-content: center;
     height: 100vh;
     align-items: center;
-    background-color: aliceblue;
-    font-family: sans-serif;
+    background-color: lightgoldenrodyellow;
+    font-family: 'Courier New', Courier, monospace;
+    color: darkcyan;
 }
 
-.btn span{
-    position: relative;
-    z-index: 1;
+.container{
+    background-color: rgba(255, 255, 255, 0.3);
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, .3);
+    border-radius: 10px;
+    width: 85%;
+    max-width: 750px;
 }
 
-.btn{
-    background-color: pink;
-    padding: 20px 40px;
-    border-radius: 5px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, .3);
-    text-decoration: none;
-    color: black;
-    position: relative;
-    overflow: hidden;
+.input-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 18px;
+    font-weight: 700;
 }
 
-.btn::before{
-    content: "";
-    position: absolute;
-    background-color:  orangered;
-    width: 0px;
-    height: 0px;
-    left: var(--xPos);
-    top: var(--yPos);
-    transform: translate(-50%, -50%);
-    border-radius: 50%;
-    transition: width 0.5s, height 0.5s;
+.input{
+    padding: 10px ;
+    width: 70%;
+    background-color: rgba(255, 255, 255, 0.3);
+    border-color: rgba(255, 255, 255, 0.5);
+    font-size: 18px;
+    border-radius: 10px;
+    color: darkgreen;
+    outline: 0;
+}
+.input-type{
+    padding: 10px ;
+    width: auto;
+    margin: 0 12px;
+    background-color: rgba(255, 255, 255, 0.3);
+    border-color: rgba(255, 255, 255, 0.5);
+    font-size: 18px;
+    border-radius: 10px;
+    color: darkgreen;
+    outline: 0;
 }
 
-.btn:hover::before{
-    width: 300px;
-    height: 300px;
+.error{
+    color: red;
 }

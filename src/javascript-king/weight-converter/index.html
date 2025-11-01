@@ -1,15 +1,40 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Button Ripple Effect</title>
+    <title>Weight Converter</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <a href="#" onclick="window.history.back()" class="btn"><span>Kembali</span></a>
+    <div class="container">
+        <h1 class="heading">Weight Converter</h1>
+        <div class="input-container">
+            <select class="input-type" id="type-input">
+                <option value="" selected>Pounds</option>
+                <option value="">Kilogram</option>
+                <option value="">Gram</option>
+                <option value="">Miligram</option>
+            </select>
+            <input type="number" id="input" class="input" step=".1" placeholder="Enter number">
+        </div>
+        <p>
+            Weight in <select class="input-type" id="type-result">
+                <option value="">Pounds</option>
+                <option value="" selected>Kilogram</option>
+                <option value="">Gram</option>
+                <option value="">Miligram</option>
+            </select> is: <span id="result">0</span> <span id="type-unit"></span>
+        </p>
+        <p class="error" id="error">
+
+        </p>
+    </div>
 </body>
 <script src="script.js">
 
 </script>
+
 </html>
