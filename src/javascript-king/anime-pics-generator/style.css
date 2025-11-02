@@ -16,6 +16,7 @@ body{
     padding: 8px 40px;
     min-width: 450px;
     margin: 5px;
+    position: relative;
 }
 
 .btn{
@@ -81,4 +82,30 @@ body{
 
 #download:hover{
 background-color: #6da6ad;
+}
+
+.karbit-alert {
+    position: absolute;
+    top: 0;
+    right: 50%;
+    transform: translate(50%, 25%);
+    height: 380px;
+    width: auto;
+    display: none;
+    border-radius: 6px;
+    cursor: crosshair;
+    transition: filter 0.2s ease;
+}
+
+@keyframes shake {
+    0%, 100% { transform: translate(50%, 25%) rotate(0deg); }
+    20% { transform: translate(50%, 25%) rotate(-4deg); }
+    40% { transform: translate(50%, 25%) rotate(4deg); }
+    60% { transform: translate(50%, 25%) rotate(-3deg); }
+    80% { transform: translate(50%, 25%) rotate(3deg); }
+}
+
+.damage-effect {
+    filter: grayscale(100%) brightness(0.8);
+    animation: shake 0.25s ease-in-out;
 }

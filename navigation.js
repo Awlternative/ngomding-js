@@ -232,24 +232,44 @@ const dataProjects = [
         path: "src/coding-nepal/",
         projects: [
             {
-                title: "-",
-                link: "-/index.html",
+                title: "Playable Piano",
+                link: "playable-piano/index.html",
             },
             {
-                title: "-",
-                link: "-/index.html",
+                title: "Rock Paper Scissors Game",
+                link: "rock-paper-scissor-game/index.html",
             },
             {
-                title: "-",
-                link: "-/index.html",
+                title: "Memory Card Game",
+                link: "memory-card-game/index.html",
             },
             {
-                title: "-",
-                link: "-/index.html",
+                title: "Gradient Color",
+                link: "gradient-color/index.html",
             },
             {
-                title: "-",
-                link: "-/index.html",
+                title: "Word Scramble Game",
+                link: "word-scramble-game/index.html",
+            },
+            {
+                title: "Responsive Card",
+                link: "responsive-card/index.html",
+            },
+            {
+                title: "Snake Game",
+                link: "snake-game/index.html",
+            },
+            {
+                title: "Typing Speed Game",
+                link: "typing-speed-game/index.html",
+            },
+            {
+                title: "AI Chatbot",
+                link: "a-chatbot/index.html",
+            },
+            {
+                title: "Hangman Game",
+                link: "hangman-game/index.html",
             },
         ]
     },
