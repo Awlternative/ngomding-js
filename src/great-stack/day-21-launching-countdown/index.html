@@ -1,18 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Launching Countdown - Day 21</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
     <div class="container">
-        <img src="images/logo.png" class="logo">
+        <h1 class="logo" style="color: aliceblue;">dawsia</h1>
 
         <div class="content">
-            <p>Website sedang dalam pemeliharaan</p>
-            <h1><span>Peluncuran</span> Segera Hadir!</h1>
+            <p>Website sedang dalam pemeliharaan sampai</p>
+            <h1><span>Ulang Tahun</span>-nya Mimin</h1>
             <div class="launch-time">
                 <div>
                     <p id="days">00</p>
@@ -31,13 +33,16 @@
                     <span>Detik</span>
                 </div>
             </div>
-            <button type="button">Pelajari Lebih Lanjut <img src="images/triangle.png"></button>
+            <button type="button" onclick="window.history.back()">Kembali<img src="images/triangle.png" style="transform: rotate(180deg);"></button>
         </div>
+        <span class="rocket">🥳</span>
         <img src="images/rocket.png" class="rocket">
     </div>
     <script>
-        var countDownDate = new Date("Jan 19, 2026 00:00:00").getTime();
-        var x = setInterval(function(){
+        const now = new Date();
+        const currentYear = now.getFullYear();
+        var countDownDate = new Date(`Jan 19, ${currentYear + 1} 00:00:00`).getTime();
+        var x = setInterval(function () {
             var now = new Date().getTime();
             var distance = countDownDate - now;
 
@@ -50,8 +55,8 @@
             document.getElementById("hours").innerHTML = hours;
             document.getElementById("minutes").innerHTML = minutes;
             document.getElementById("seconds").innerHTML = seconds;
-            
-            if(distance < 0){
+
+            if (distance < 0) {
                 clearInterval(x);
                 document.getElementById("days").innerHTML = "00";
                 document.getElementById("hours").innerHTML = "00";
@@ -61,4 +66,5 @@
         }, 1000);
     </script>
 </body>
+
 </html>

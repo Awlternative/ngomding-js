@@ -59,14 +59,14 @@ h2{
 
 
 .countdown #day::before{
-    content: "Days";
+    content: "Hari";
 }
 .countdown #hour::before{
-    content: "Hours";
+    content: "Jam";
 }
 .countdown #minute::before{
-    content: "Minutes";
+    content: "Menit";
 }
 .countdown #second::before{
-    content: "Seconds";
+    content: "Detik";
 }

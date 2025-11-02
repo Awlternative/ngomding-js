@@ -221,6 +221,10 @@ const dataProjects = [
                 link: "rotating-image-gallery/index.html",
             },
             {
+                title: "Mouse Event",
+                link: "mouse-event/index.html",
+            },
+            {
                 title: "Step Progress Bar",
                 link: "step-progress-bar/index.html",
             },
