@@ -260,6 +260,10 @@ const dataProjects = [
                 link: "responsive-card/index.html",
             },
             {
+                title: "Infinite Carousel",
+                link: "infinite-carousel/index.html",
+            },
+            {
                 title: "Snake Game",
                 link: "snake-game/index.html",
             },
@@ -268,12 +272,56 @@ const dataProjects = [
                 link: "typing-speed-game/index.html",
             },
             {
-                title: "AI Chatbot",
-                link: "a-chatbot/index.html",
+                title: "Drag and Drop Sort",
+                link: "drag-drog-sort/index.html",
+            },
+            {
+                title: "Draggable Bottom Sheet",
+                link: "draggable-bottom-sheet/index.html",
+            },
+            {
+                title: "Draggable Element",
+                link: "draggable-element/index.html",
+            },
+            {
+                title: "Custom Right Click",
+                link: "custom-right-click/index.html",
+            },
+            {
+                title: "Sidebar Menu Theme",
+                link: "sidebar-menu-theme/index.html",
+            },
+            {
+                title: "Easy Image Editor",
+                link: "easy-image-editor/index.html",
+            },
+            {
+                title: "Image Compressor",
+                link: "image-compressor/index.html",
+            },
+            {
+                title: "Drawing or Paint",
+                link: "drawing-or-paint/index.html",
+            },
+            {
+                title: "Music Player 2",
+                link: "music-player/index.html",
+            },
+            {
+                title: "English Dictionary",
+                link: "english-dictionary/index.html",
             },
             {
                 title: "Hangman Game",
                 link: "hangman-game/index.html",
+            },
+            {
+                title: "AI Chatbot",
+                link: "ai-chatbot/index.html",
+            },
+            {
+                title: "Gemini AI Chatbot",
+                link: "gemini-chatbot/index.html",
             },
         ]
     },

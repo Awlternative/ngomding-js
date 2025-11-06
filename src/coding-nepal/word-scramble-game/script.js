@@ -53,6 +53,8 @@ const checkWord = () => {
     initGame(lang);
 }
 
+initGame(lang);
+
 refreshBtn.addEventListener("click", () => initGame(lang));
 checkBtn.addEventListener("click", checkWord);
 langSelect.addEventListener("change", () => {
