@@ -20,13 +20,40 @@ const getRandomColor = () => {
   return `#${Math.floor(Math.random() * 0xffffff).toString(16).padStart(6, "0")}`;
 };
 
+// tambahkan drag event di sini
+let draggedItem = null;
+function addDragEvents(input) {
+  input.addEventListener("dragstart", () => {
+    draggedItem = input;
+  });
+
+  input.addEventListener("dragover", e => e.preventDefault());
+
+  input.addEventListener("drop", e => {
+    e.preventDefault();
+    if (draggedItem && draggedItem !== input) {
+      const allInputs = Array.from(inputsContainer.children);
+      const draggedIndex = allInputs.indexOf(draggedItem);
+      const dropIndex = allInputs.indexOf(input);
+      if (draggedIndex < dropIndex) {
+        input.after(draggedItem);
+      } else {
+        input.before(draggedItem);
+      }
+      generateGradient(false);
+    }
+  });
+}
+
 const updateColorInputs = (colors) => {
   inputsContainer.innerHTML = '';
   colors.forEach(color => {
     const input = document.createElement('input');
     input.type = 'color';
+    input.draggable = true;
     input.value = color;
     input.addEventListener("input", () => generateGradient(false));
+    addDragEvents(input);
     inputsContainer.appendChild(input);
   });
 };
@@ -53,7 +80,9 @@ addColorBtn.addEventListener("click", () => {
   const newInput = document.createElement("input");
   newInput.type = "color";
   newInput.value = getRandomColor();
+  newInput.draggable = true;
   newInput.addEventListener("input", () => generateGradient(false));
+  addDragEvents(newInput);
   inputsContainer.appendChild(newInput);
   generateGradient(false);
 });
