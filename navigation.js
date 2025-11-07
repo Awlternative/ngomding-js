@@ -256,16 +256,16 @@ const dataProjects = [
                 link: "word-scramble-game/index.html",
             },
             {
-                title: "Responsive Card",
-                link: "responsive-card/index.html",
+                title: "Snake Game",
+                link: "snake-game/index.html",
+            },
+            {
+                title: "Card Slider",
+                link: "card-slider/index.html",
             },
             {
                 title: "Infinite Carousel",
                 link: "infinite-carousel/index.html",
-            },
-            {
-                title: "Snake Game",
-                link: "snake-game/index.html",
             },
             {
                 title: "Typing Speed Game",
