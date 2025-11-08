@@ -16,13 +16,18 @@ body{
 }
 
 .wrapper .card{
-    width: 350px;
+    width: 450px;
     height: auto;
     display: flex;
     flex-direction: column;
     background: #fff;
     border-radius: 20px;
     box-shadow: 0 10px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+}
+
+.wrapper .card:hover{
+        transform: translateY(-10px);
 }
 
 .card .card-image{

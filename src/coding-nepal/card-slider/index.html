@@ -6,26 +6,125 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Card Slider</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
 </head>
 
 <body>
   <div class="container">
     <div class="wrapper">
       <div class="card-list">
-        <div class="card">
+        <div class="card swiper-slide">
+          <div class="card-image">
+            <img src="images/design.jpg" alt="Design">
+            <p class="card-tag">Design</p>
+          </div>
+          <div class="card-content">
+            <h3 class="card-title">Modern UI Trends for 2025</h3>
+            <p class="card-text">
+              Tahun 2025 menghadirkan tren UI yang lebih berani dan intuitif. Desain flat kini berevolusi menjadi gaya
+              neo-minimalis dengan fokus pada tipografi besar, animasi halus, dan elemen 3D yang ringan. Warna-warna
+              lembut dan kontras tinggi digunakan untuk pengalaman pengguna yang lebih imersif.
+            </p>
+            <div class="card-footer">
+              <div class="card-profile">
+                <img src="images/user-1.jpg" alt="">
+                <div class="card-profile-info">
+                  <span class="card-profile-name">Ilham</span>
+                  <span class="card-profile-role">UI Designer</span>
+                </div>
+              </div>
+              <a href="#" class="card-button">Baca Lebih Lanjut</a>
+            </div>
+          </div>
+        </div>
+        <div class="card swiper-slide">
           <div class="card-image">
             <img src="images/development.jpg" alt="">
             <p class="card-tag">Development</p>
           </div>
           <div class="card-content">
-            <h3 class="card-title">Framework-Framework Terbaik Frontend</h3>
-            <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quasi optio odit adipisci blanditiis? Omnis sed, alias at sequi odio explicabo.</p>
+            <h3 class="card-title">Framework Frontend Terbaik 2025</h3>
+            <p class="card-text">
+              Framework seperti React, Vue, dan Svelte masih mendominasi, tapi kini muncul pesaing baru seperti Qwik dan
+              Solid.js yang menonjol karena efisiensi dan kecepatan rendering. Developer kini berfokus pada performa
+              ringan dan dukungan SSR yang optimal.
+            </p>
+            <div class="card-footer">
+              <div class="card-profile">
+                <img src="images/user-4.jpg" alt="">
+                <div class="card-profile-info">
+                  <span class="card-profile-name">Ahmad</span>
+                  <span class="card-profile-role">Frontend Developer</span>
+                </div>
+              </div>
+              <a href="#" class="card-button">Baca Lebih Lanjut</a>
+            </div>
+          </div>
+        </div>
+        <div class="card swiper-slide">
+          <div class="card-image">
+            <img src="images/ai.jpg" alt="">
+            <p class="card-tag">Development</p>
+          </div>
+          <div class="card-content">
+            <h3 class="card-title">Tips Meningkatkan Performa Website</h3>
+            <p class="card-text">
+              Optimasi gambar, caching, dan lazy loading tetap menjadi kunci utama. Gunakan Lighthouse untuk audit
+              performa dan pastikan penggunaan bundler modern seperti Vite agar proses build lebih cepat dan ukuran file
+              lebih kecil.
+            </p>
+            <div class="card-footer">
+              <div class="card-profile">
+                <img src="images/user-3.jpg" alt="">
+                <div class="card-profile-info">
+                  <span class="card-profile-name">Farhan</span>
+                  <span class="card-profile-role">Web Developer</span>
+                </div>
+              </div>
+              <a href="#" class="card-button">Baca Lebih Lanjut</a>
+            </div>
+          </div>
+        </div>
+        <div class="card swiper-slide">
+          <div class="card-image">
+            <img src="images/animation.jpg" alt="">
+            <p class="card-tag">Development</p>
+          </div>
+          <div class="card-content">
+            <h3 class="card-title">Pentingnya Testing Dalam Pengembangan Aplikasi</h3>
+            <p class="card-text">
+              Unit test dan integration test kini menjadi standar wajib. Framework seperti Vitest dan Jest semakin mudah
+              digunakan untuk menjaga kualitas aplikasi dan mencegah bug di tahap produksi.
+            </p>
             <div class="card-footer">
               <div class="card-profile">
                 <img src="images/user-2.jpg" alt="">
                 <div class="card-profile-info">
-                  <span class="card-profile-name">ABCD</span>
-                  <span class="card-profile-role">Developer</span>
+                  <span class="card-profile-name">Rina</span>
+                  <span class="card-profile-role">Software Engineer</span>
+                </div>
+              </div>
+              <a href="#" class="card-button">Baca Lebih Lanjut</a>
+            </div>
+          </div>
+        </div>
+        <div class="card swiper-slide">
+          <div class="card-image">
+            <img src="images/productivity.jpg" alt="">
+            <p class="card-tag">Development</p>
+          </div>
+          <div class="card-content">
+            <h3 class="card-title">AI dalam Dunia Frontend</h3>
+            <p class="card-text">
+              AI kini membantu developer menulis kode lebih cepat dengan alat seperti GitHub Copilot dan Cursor.
+              Integrasi AI juga membuka potensi dalam personalisasi UI secara real-time berdasarkan perilaku pengguna.
+            </p>
+            <div class="card-footer">
+              <div class="card-profile">
+                <img src="images/user-2.jpg" alt="">
+                <div class="card-profile-info">
+                  <span class="card-profile-name">Lilian</span>
+                  <span class="card-profile-role">AI Developer</span>
                 </div>
               </div>
               <a href="#" class="card-button">Baca Lebih Lanjut</a>
@@ -33,9 +132,20 @@
           </div>
         </div>
       </div>
+      <!-- If we need pagination -->
+      <div class="swiper-pagination"></div>
+
+      <!-- If we need navigation buttons -->
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-button-next"></div>
+
+      <!-- If we need scrollbar -->
+      <div class="swiper-scrollbar"></div>
     </div>
+
   </div>
 </body>
 <script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
 
 </html>
