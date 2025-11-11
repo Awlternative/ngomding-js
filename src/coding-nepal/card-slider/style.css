@@ -1,13 +1,13 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap');
 
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
     font-family: 'Inter', sans-serif;
 }
 
-body{
+body {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -15,8 +15,14 @@ body{
     background: linear-gradient(#EFEFFF, #CCCBFF);
 }
 
-.wrapper .card{
-    width: 450px;
+.wrapper {
+    max-width: 1000px;
+    padding: 20px 10px;
+    margin: 0 60px 35px;
+    overflow: hidden;
+}
+
+.wrapper .card {
     height: auto;
     display: flex;
     flex-direction: column;
@@ -26,15 +32,15 @@ body{
     transition: transform 0.3s ease;
 }
 
-.wrapper .card:hover{
-        transform: translateY(-10px);
+.wrapper .card:hover {
+    transform: translateY(-10px);
 }
 
-.card .card-image{
+.card .card-image {
     position: relative;
 }
 
-.card .card-image img{
+.card .card-image img {
     width: 100%;
     border-radius: 22px;
     padding: 10px;
@@ -42,7 +48,7 @@ body{
     object-fit: cover;
 }
 
-.card .card-image .card-tag{
+.card .card-image .card-tag {
     position: absolute;
     left: 25px;
     top: 25px;
@@ -56,21 +62,24 @@ body{
     background: rgba(255, 255, 255, 0.9);
 }
 
-.card .card-content{
+.card .card-content {
     flex: 1;
     display: flex;
     flex-direction: column;
     padding: 10px 25px 25px;
+    position: relative;
+    z-index: 2;
 }
 
-.card .card-content .card-title{
+.card .card-content .card-title {
     color: #111111;
     font-size: 1.25rem;
     font-weight: 700;
     line-height: 1.3;
     margin-bottom: 15px;
 }
-.card .card-content .card-text{
+
+.card .card-content .card-text {
     color: #747474;
     font-size: 0.95rem;
     font-weight: 700;
@@ -78,7 +87,7 @@ body{
     margin-bottom: 20px;
 }
 
-.card .card-content .card-footer{
+.card .card-content .card-footer {
     display: flex;
     align-content: center;
     padding-top: 15px;
@@ -87,12 +96,12 @@ body{
     border-top: 1px solid rgba(0, 0, 0, 0.08);
 }
 
-.card .card-footer .card-profile{
+.card .card-footer .card-profile {
     display: flex;
     align-items: center;
 }
 
-.card .card-profile img{
+.card .card-profile img {
     width: 35px;
     height: 35px;
     margin-right: 1px;
@@ -102,24 +111,24 @@ body{
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
 }
 
-.card .card-profile .card-profile-info{
+.card .card-profile .card-profile-info {
     display: flex;
     flex-direction: column;
 }
 
-.card .card-profile .card-profile-name{
+.card .card-profile .card-profile-name {
     font-size: 0.875rem;
     font-weight: 600;
     color: #202020;
 }
 
-.card .card-profile .card-profile-role{
+.card .card-profile .card-profile-role {
     font-size: 0.8rem;
     color: #a7a7a7;
 
 }
 
-.card .card-footer .card-button{
+.card .card-footer .card-button {
     color: #fff;
     padding: 10px 20px;
     border-radius: 30px;
@@ -131,7 +140,58 @@ body{
     transition: all 0.3s ease;
 }
 
-.card .card-footer .card-button:hover{
-transform: translateY(-3px);
-box-shadow: 0 8px 15px rgba(99, 102, 241, 0.3);
+.card .card-footer .card-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 15px rgba(99, 102, 241, 0.3);
+}
+
+.wrapper .swiper-pagination-bullet {
+    height: 15px;
+    width: 15px;
+    overflow: hidden;
+    opacity: 1;
+    background: #B1B3F8;
+}
+
+.wrapper .swiper-pagination-bullet-active::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    background: #6366f1;
+    transform: scaleX(0);
+    transform-origin: left center;
+    animation: autoplay-loading 5s linear forwards;
+}
+
+.container:hover .wrapper .swiper-pagination-bullet-active::before {
+    animation-play-state: paused;
+}
+
+@keyframes autoplay-loading {
+    100% {
+        transform: scaleX(1);
+    }
+}
+
+.wrapper :where(.swiper-button-prev, .swiper-button-next) {
+    color: #6366f1;
+    margin-top: -35px;
+    transition: all 0.3s ease;
+}
+
+.wrapper :where(.swiper-button-prev, .swiper-button-next):hover {
+    color: #8b5cf6;
+}
+
+@media (max-width: 758px) {
+    .wrapper {
+        margin: 0 10px 25px;
+    }
+
+    .wrapper :where(.swiper-button-prev, .swiper-button-next) {
+        display: none;
+    }
 }
