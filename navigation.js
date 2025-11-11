@@ -264,8 +264,12 @@ const dataProjects = [
                 link: "card-slider/index.html",
             },
             {
-                title: "Infinite Carousel",
-                link: "infinite-carousel/index.html",
+                title: "Draggable Card Slider",
+                link: "draggable-card-slider/index.html",
+            },
+            {
+                title: "Responsive Image Slider",
+                link: "responsive-image-slider/index.html",
             },
             {
                 title: "Typing Speed Game",
@@ -286,6 +290,10 @@ const dataProjects = [
             {
                 title: "Custom Right Click",
                 link: "custom-right-click/index.html",
+            },
+            {
+                title: "User Location",
+                link: "user-location/index.html",
             },
             {
                 title: "Sidebar Menu Theme",
@@ -322,6 +330,46 @@ const dataProjects = [
             {
                 title: "Gemini AI Chatbot",
                 link: "gemini-chatbot/index.html",
+            },
+            {
+                title: "Coffe Web",
+                link: "coffe-web/index.html",
+            },
+            {
+                title: "Multiple Upload",
+                link: "multiple-upload/index.html",
+            },
+            {
+                title: "Browser Detect",
+                link: "browser-detect/index.html",
+            },
+            {
+                title: "Pricing Card",
+                link: "pricing-card/index.html",
+            },
+            {
+                title: "Youtube Clone UI",
+                link: "youtube-clone-ui/index.html",
+            },
+            {
+                title: "Responsive Timeline",
+                link: "responsive-timeline/index.html",
+            },
+            {
+                title: "Tic Tac Toe Game",
+                link: "tic-tac-toe/index.html",
+            },
+            {
+                title: "Skeleton UI",
+                link: "skeleton-ui/index.html",
+            },
+            {
+                title: "Network Checking",
+                link: "network-checking/index.html",
+            },
+            {
+                title: "Language translator",
+                link: "language-translator/index.html",
             },
         ]
     },
