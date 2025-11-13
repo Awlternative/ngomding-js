@@ -18,9 +18,9 @@ carouselChildrens.slice(0, cardPerView).forEach(card => {
 
 //event buttons
 arrowBtns.forEach(btn => {
-    btn.addEventListener("click", () => {
-        carousel.scrollLeft += btn.id === "left" ? -firstCardWidth : firstCardWidth;
-    })
+  btn.addEventListener("click", () => {
+    carousel.scrollLeft += btn.id === "left" ? -firstCardWidth : firstCardWidth;
+  });
 });
 
 const dragStart = (e) => {
@@ -39,9 +39,11 @@ const dragging = (e) => {
 
 }
 
-const dragStop = (e) => {
+const dragStop = () => {
     isDragging = false;
     carousel.classList.remove("dragging");
+
+    
 }
 
 const autoPlay = () => {
@@ -52,20 +54,28 @@ const autoPlay = () => {
 
 
 const infiniteScroll = () => {
-    if (carousel.scrollLeft === 0) {
-        carousel.classList.add("no-transition");
-        carousel.scrollLeft = carousel.scrollWidth - (2 * carousel.offsetWidth);
-        carousel.classList.remove("no-transition");
-    }
-    else if (Math.ceil(carousel.scrollLeft) === carousel.scrollWidth - carousel.offsetWidth) {
-        carousel.classList.add("no-transition");
-        carousel.scrollLeft = carousel.offsetWidth;
-        carousel.classList.remove("no-transition");
-    }
+  const maxScrollLeft = carousel.scrollWidth - carousel.offsetWidth;
 
-    clearTimeout(timeoutId);
-    if(!wrapper.matches(":hover")) autoPlay();
-}
+  // jika sudah sampai paling kiri (clone area kiri)
+  if (carousel.scrollLeft <= 0) {
+    carousel.classList.add("no-transition");
+    // lompat ke area konten asli bagian kanan
+    carousel.scrollLeft = maxScrollLeft - (cardPerView * firstCardWidth);
+    carousel.classList.remove("no-transition");
+  }
+
+  // jika sudah sampai paling kanan (clone area kanan)
+  else if (carousel.scrollLeft >= maxScrollLeft - 1) {
+    carousel.classList.add("no-transition");
+    // lompat ke area konten asli bagian kiri
+    carousel.scrollLeft = cardPerView * firstCardWidth;
+    carousel.classList.remove("no-transition");
+  }
+
+  clearTimeout(timeoutId);
+  if (!wrapper.matches(":hover")) autoPlay();
+};
+
 autoPlay();
 
 carousel.addEventListener("mousedown", dragStart);

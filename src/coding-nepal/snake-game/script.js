@@ -41,8 +41,11 @@ const changeDirection = (e) => {
     initGame();
 }
 
-controls.forEach(key=> {
- key.addEventListener("click", ()=>  changeDirection({key: key.dataset.key}));
+scoreElement.innerHTML = `Score: ${score}`;
+highScoreElement.innerHTML = `High Score: ${highScore}`;
+
+controls.forEach(key => {
+    key.addEventListener("click", () => changeDirection({ key: key.dataset.key }));
 })
 
 const initGame = () => {

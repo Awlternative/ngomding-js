@@ -268,8 +268,8 @@ const dataProjects = [
                 link: "draggable-card-slider/index.html",
             },
             {
-                title: "Responsive Image Slider",
-                link: "responsive-image-slider/index.html",
+                title: "Image Slider",
+                link: "image-slider/index.html",
             },
             {
                 title: "Typing Speed Game",
