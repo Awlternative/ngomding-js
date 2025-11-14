@@ -1,24 +1,78 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Image Slider</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
   <div class="slider-container">
-    <div class="slider-wrapper">
-      <div class="slider-item">
+    <!-- Slider List Items---->
+    <div class="slider-wrapper swiper-wrapper">
+      <div class="slider-item swiper-slide">
         <div class="slide-content">
           <h3 class="slide-subtitle">Slide 01</h3>
           <h2 class="slide-title">Lorem ipsum dolor sit amet consectetur.</h2>
-          <p class="slide-description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Harum totam obcaecati numquam?</p>
+          <p class="slide-description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Harum totam obcaecati
+            numquam?</p>
+          <a href="#" class="slide-button"><span>Learn More</span></a>
         </div>
-        <a href="#" class="slide-button"><span>Learn More</span></a>
+      </div>
+      <div class="slider-item swiper-slide">
+        <div class="slide-content">
+          <h3 class="slide-subtitle">Slide 02</h3>
+          <h2 class="slide-title">Lorem ipsum dolor sit amet consectetur.</h2>
+          <p class="slide-description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Harum totam obcaecati
+            numquam?</p>
+          <a href="#" class="slide-button"><span>Learn More</span></a>
+        </div>
+      </div>
+      <div class="slider-item swiper-slide">
+        <div class="slide-content">
+          <h3 class="slide-subtitle">Slide 03</h3>
+          <h2 class="slide-title">Lorem ipsum dolor sit amet consectetur.</h2>
+          <p class="slide-description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Harum totam obcaecati
+            numquam?</p>
+          <a href="#" class="slide-button"><span>Learn More</span></a>
+        </div>
+      </div>
+      <div class="slider-item swiper-slide">
+        <div class="slide-content">
+          <h3 class="slide-subtitle">Slide 04</h3>
+          <h2 class="slide-title">Lorem ipsum dolor sit amet consectetur.</h2>
+          <p class="slide-description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Harum totam obcaecati
+            numquam?</p>
+          <a href="#" class="slide-button"><span>Learn More</span></a>
+        </div>
+      </div>
+      <div class="slider-item swiper-slide">
+        <div class="slide-content">
+          <h3 class="slide-subtitle">Slide 05</h3>
+          <h2 class="slide-title">Lorem ipsum dolor sit amet consectetur.</h2>
+          <p class="slide-description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Harum totam obcaecati
+            numquam?</p>
+          <a href="#" class="slide-button"><span>Learn More</span></a>
+        </div>
       </div>
     </div>
+
+    <!-- Slider Pagination---->
+    <div class="slider-controls">
+      <ul class="slider-pagination">
+          <li class="slider-tab">Lorem ipsum dolor sit.1</li>
+          <li class="slider-tab">Lorem ipsum dolor sit.2</li>
+          <li class="slider-tab">Lorem ipsum dolor sit.3</li>
+          <li class="slider-tab">Lorem ipsum dolor sit.4</li>
+          <li class="slider-tab">Lorem ipsum dolor sit.5</li>
+      </ul>
+    </div>
   </div>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="script.js"></script>
 </body>
-<script src="script.js"></script>
+
 </html>
