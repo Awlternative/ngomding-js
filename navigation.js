@@ -279,98 +279,98 @@ const dataProjects = [
                 title: "Drag and Drop Sort",
                 link: "drag-drop-sort/index.html",
             },
-            {
-                title: "Draggable Bottom Sheet",
-                link: "draggable-bottom-sheet/index.html",
-            },
-            {
-                title: "Draggable Element",
-                link: "draggable-element/index.html",
-            },
-            {
-                title: "Custom Right Click",
-                link: "custom-right-click/index.html",
-            },
+            // {
+            //     title: "Draggable Bottom Sheet",
+            //     link: "draggable-bottom-sheet/index.html",
+            // },
+            // {
+            //     title: "Draggable Element",
+            //     link: "draggable-element/index.html",
+            // },
+            // {
+            //     title: "Custom Right Click",
+            //     link: "custom-right-click/index.html",
+            // },
             {
                 title: "User Location",
                 link: "user-location/index.html",
             },
-            {
-                title: "Sidebar Menu Theme",
-                link: "sidebar-menu-theme/index.html",
-            },
-            {
-                title: "Easy Image Editor",
-                link: "easy-image-editor/index.html",
-            },
-            {
-                title: "Image Compressor",
-                link: "image-compressor/index.html",
-            },
-            {
-                title: "Drawing or Paint",
-                link: "drawing-or-paint/index.html",
-            },
-            {
-                title: "Music Player 2",
-                link: "music-player/index.html",
-            },
-            {
-                title: "English Dictionary",
-                link: "english-dictionary/index.html",
-            },
-            {
-                title: "Hangman Game",
-                link: "hangman-game/index.html",
-            },
-            {
-                title: "AI Chatbot",
-                link: "ai-chatbot/index.html",
-            },
-            {
-                title: "Gemini AI Chatbot",
-                link: "gemini-chatbot/index.html",
-            },
-            {
-                title: "Coffe Web",
-                link: "coffe-web/index.html",
-            },
-            {
-                title: "Multiple Upload",
-                link: "multiple-upload/index.html",
-            },
-            {
-                title: "Browser Detect",
-                link: "browser-detect/index.html",
-            },
-            {
-                title: "Pricing Card",
-                link: "pricing-card/index.html",
-            },
-            {
-                title: "Youtube Clone UI",
-                link: "youtube-clone-ui/index.html",
-            },
-            {
-                title: "Responsive Timeline",
-                link: "responsive-timeline/index.html",
-            },
-            {
-                title: "Tic Tac Toe Game",
-                link: "tic-tac-toe/index.html",
-            },
-            {
-                title: "Skeleton UI",
-                link: "skeleton-ui/index.html",
-            },
-            {
-                title: "Network Checking",
-                link: "network-checking/index.html",
-            },
-            {
-                title: "Language translator",
-                link: "language-translator/index.html",
-            },
+            // {
+            //     title: "Sidebar Menu Theme",
+            //     link: "sidebar-menu-theme/index.html",
+            // },
+            // {
+            //     title: "Easy Image Editor",
+            //     link: "easy-image-editor/index.html",
+            // },
+            // {
+            //     title: "Image Compressor",
+            //     link: "image-compressor/index.html",
+            // },
+            // {
+            //     title: "Drawing or Paint",
+            //     link: "drawing-or-paint/index.html",
+            // },
+            // {
+            //     title: "Music Player 2",
+            //     link: "music-player/index.html",
+            // },
+            // {
+            //     title: "English Dictionary",
+            //     link: "english-dictionary/index.html",
+            // },
+            // {
+            //     title: "Hangman Game",
+            //     link: "hangman-game/index.html",
+            // },
+            // {
+            //     title: "AI Chatbot",
+            //     link: "ai-chatbot/index.html",
+            // },
+            // {
+            //     title: "Gemini AI Chatbot",
+            //     link: "gemini-chatbot/index.html",
+            // },
+            // {
+            //     title: "Coffe Web",
+            //     link: "coffe-web/index.html",
+            // },
+            // {
+            //     title: "Multiple Upload",
+            //     link: "multiple-upload/index.html",
+            // },
+            // {
+            //     title: "Browser Detect",
+            //     link: "browser-detect/index.html",
+            // },
+            // {
+            //     title: "Pricing Card",
+            //     link: "pricing-card/index.html",
+            // },
+            // {
+            //     title: "Youtube Clone UI",
+            //     link: "youtube-clone-ui/index.html",
+            // },
+            // {
+            //     title: "Responsive Timeline",
+            //     link: "responsive-timeline/index.html",
+            // },
+            // {
+            //     title: "Tic Tac Toe Game",
+            //     link: "tic-tac-toe/index.html",
+            // },
+            // {
+            //     title: "Skeleton UI",
+            //     link: "skeleton-ui/index.html",
+            // },
+            // {
+            //     title: "Network Checking",
+            //     link: "network-checking/index.html",
+            // },
+            // {
+            //     title: "Language translator",
+            //     link: "language-translator/index.html",
+            // },
         ]
     },
 ]
