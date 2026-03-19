@@ -279,10 +279,10 @@ const dataProjects = [
                 title: "Drag and Drop Sort",
                 link: "drag-drop-sort/index.html",
             },
-            // {
-            //     title: "Draggable Bottom Sheet",
-            //     link: "draggable-bottom-sheet/index.html",
-            // },
+            {
+                title: "Draggable Bottom Sheet",
+                link: "draggable-bottom-sheet/index.html",
+            },
             // {
             //     title: "Draggable Element",
             //     link: "draggable-element/index.html",
