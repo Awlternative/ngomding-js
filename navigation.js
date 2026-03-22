@@ -283,10 +283,10 @@ const dataProjects = [
                 title: "Draggable Bottom Sheet",
                 link: "draggable-bottom-sheet/index.html",
             },
-            // {
-            //     title: "Draggable Element",
-            //     link: "draggable-element/index.html",
-            // },
+            {
+                title: "Draggable Element",
+                link: "draggable-element/index.html",
+            },
             // {
             //     title: "Custom Right Click",
             //     link: "custom-right-click/index.html",
