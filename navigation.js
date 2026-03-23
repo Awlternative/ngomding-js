@@ -287,10 +287,10 @@ const dataProjects = [
                 title: "Draggable Element",
                 link: "draggable-element/index.html",
             },
-            // {
-            //     title: "Custom Right Click",
-            //     link: "custom-right-click/index.html",
-            // },
+            {
+                title: "Custom Right Click",
+                link: "custom-right-click/index.html",
+            },
             {
                 title: "User Location",
                 link: "user-location/index.html",
