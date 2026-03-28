@@ -295,10 +295,10 @@ const dataProjects = [
                 title: "User Location",
                 link: "user-location/index.html",
             },
-            // {
-            //     title: "Sidebar Menu Theme",
-            //     link: "sidebar-menu-theme/index.html",
-            // },
+            {
+                title: "Sidebar Menu Theme",
+                link: "sidebar-menu-theme/index.html",
+            },
             // {
             //     title: "Easy Image Editor",
             //     link: "easy-image-editor/index.html",
